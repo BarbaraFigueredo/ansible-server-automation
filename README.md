@@ -117,3 +117,17 @@ This lab was developed to practice infrastructure automation concepts, including
 ## Scope
 
 This repository represents a local hands-on lab for learning and demonstrating Ansible automation. It does not represent a production deployment or a multi-server environment.
+
+## Screenshots
+
+### Nginx Application
+
+The application page served by Nginx after Ansible configuration.
+
+![Nginx Application](screenshots/nginx-working.png)
+
+### Ansible Execution
+
+Successful Ansible playbook execution, demonstrating server configuration and idempotency.
+
+![Ansible Execution](screenshots/ansible-execution.png)
